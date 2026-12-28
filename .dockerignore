@@ -1,0 +1,21 @@
+.git
+.gitignore
+
+# Secrets and local data
+backend/.env
+backend/database/*.sqlite*
+backend/database/seed_data.json
+
+# Dependencies and build output
+backend/vendor
+frontend/node_modules
+frontend/dist
+
+# Laravel runtime state
+backend/storage/logs
+backend/storage/framework/cache
+backend/storage/framework/sessions
+backend/storage/framework/views
+
+# Docs
+*.md
